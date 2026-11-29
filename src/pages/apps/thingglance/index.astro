@@ -159,6 +159,28 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
           </p>
         </div>
 
+        <!-- AI Assistants (MCP) -->
+        <div class="bg-glance-surface border border-glance-border-dim rounded-xl p-6">
+          <h2 class="text-xs font-sans font-semibold uppercase tracking-widest text-glance-dim mb-4">
+            AI Assistants
+          </h2>
+          <p class="font-sans text-sm text-glance-muted leading-relaxed mb-3">
+            Connect Claude Desktop, Claude Code, or any compatible assistant to thingGLANCE through a small local server built on the Model Context Protocol, an open standard for AI tool connections. Ask it "what should I cancel?" or "what is out of support?", or tell it "I just bought a Pixel 9, add it." It cannot delete anything, and every change it makes in a session can be undone, one at a time or all at once, from Settings or the tray menu.
+          </p>
+          <p class="font-sans text-sm text-glance-muted leading-relaxed mb-3">
+            Know before you enable it: anything an assistant reads is sent to that assistant's model provider (for Claude, that is Anthropic). The server listens only on your own computer and is never reachable from the network. Off by default; turn it on under Settings, then Integrations, then On this computer (desktop app only). Letting it make changes is a second, separate switch.
+          </p>
+          <p class="font-sans text-sm text-glance-muted leading-relaxed">
+            Setup for Claude Desktop, Claude Code, and everything else is covered in the
+            <a
+              href="https://github.com/glance-apps/mcp-bridge#thingglance"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="thing-accent-link link-underline"
+            >bridge README</a>.
+          </p>
+        </div>
+
       </div>
     </div>
 
